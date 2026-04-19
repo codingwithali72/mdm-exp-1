@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHECK PASSWORD</title>
+</head>
+<body>
+    <input type="password" placeholder="ENTER PASSWORD" id="PASS"><BR>
+    <input type="password" placeholder="CONFIRM PASSWORD" id="CPASS"><BR>
+    <BUTTON onclick="checkPass()">CHECK</BUTTON>
+    <p id="result"></p>
+
+
+    <SCRIPT>
+        function checkPass() {
+        let p1=document.getElementById("PASS").value;
+        let p2=document.getElementById("CPASS").value;
+        if(p1==p2){
+            document.getElementById("result").innerHTML="Password  matched";
+        }else{
+            document.getElementById("result").innerHTML="Password does not  match";
+        }
+        }
+
+    </SCRIPT>
+</body>
+</html>
