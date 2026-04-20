@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Data in URL</title>
+</head>
+<body>
+    <h1>Enter Your Information</h1>
+    <form action="" method="get">
+        <label>ENTER NAME:<input type="text" name="name" required></label><br><br>
+        <label>ENTER MAIL:<input type="email" name="email" required></label><br><br>
+        <label>ENTER PASS:<input type="password" name="password" required></label><br><br>
+        SELECT GENDER:<br>
+        <label><input type="radio" name="gender" value="Male" required> Male</label><br>
+        <label><input type="radio" name="gender" value="Female"> Female</label><br><br>
+        SELECT COURSE:<br>
+        <select name="course" required>
+            <option value="computer science">computer science</option>
+            <option value="IT">IT</option>
+            <option value="AIML">AIML</option>
+        </select><br><br>
+        HOBBIES:<br>
+        <label><input type="checkbox" name="hobby" value="READING"> READING</label><br>
+        <label><input type="checkbox" name="hobby" value="GYM"> GYM</label><br>
+        <label><input type="checkbox" name="hobby" value="SPORTS"> SPORTS</label><br><br>
+        <button type="submit">SUBMIT</button>
+        <button type="reset">RESET</button>
+    </form>
+</body>
+</html>

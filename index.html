@@ -2,34 +2,23 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
-        ul{
-            list-style: none;
-            padding: 0;
-            background-color: lightgray;
-        }
-        li{
-            display: inline-block;
-        }
-        a{
-            display: inline-block;
-            padding: 10px 15px;
-            color: black;
-        }
-        a:hover{
-            background-color: gray;
-            color: white;
-        }
-    </style>
 </head>
 <body>
-    <ul>
-        <li><a href="#">HOME</a></li>
-        <li><a href="#">ABOUT</a></li>
-        <li><a href="#">SERVICES</a></li>
-        <li><a href="#">CONTACTS</a></li>
-    </ul>
+    <button onclick="loadJSON()">Load JSON</button>
+    <div id="demo"></div>
+    <script>
+        function loadJSON() {
+            var xhttp = new XMLHttpRequest();
+            xhttp.onload = function() {
+                var obj = JSON.parse(this.responseText);
+                document.getElementById("demo").innerHTML = 
+                    obj.name + " " + obj.course + " " + obj.city;
+            }
+            xhttp.open("GET", "data.json", true);
+            xhttp.send();
+        }
+    </script>
 </body>
 </html>
