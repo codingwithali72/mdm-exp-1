@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Landing Page</title>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section id="hero">
+    <h1>Welcome to Our Product</h1>
+    <p>The best solution for your business needs</p>
+    <button onclick="document.getElementById('form').scrollIntoView()">Get Started</button>
+</section>
+
+<!-- PRODUCT DESCRIPTION -->
+<section id="product">
+    <h2>About Our Product</h2>
+    <p>Our product provides cutting-edge features to help you succeed. With easy-to-use interface and powerful tools, 
+    you can manage your business efficiently and grow faster than ever before.</p>
+    <h3>Key Features:</h3>
+    <ul>
+        <li>Easy to Use</li>
+        <li>Fast Performance</li>
+        <li>24/7 Support</li>
+        <li>Affordable Pricing</li>
+    </ul>
+</section>
+
+<!-- PRICING SECTION -->
+<section id="pricing">
+    <h2>Pricing Plans</h2>
+    
+    <div class="pricing-plan">
+        <h3>Basic Plan</h3>
+        <p>$9.99/month</p>
+        <ul>
+            <li>5 Projects</li>
+            <li>Basic Support</li>
+            <li>1GB Storage</li>
+        </ul>
+    </div>
+    
+    <div class="pricing-plan">
+        <h3>Professional Plan</h3>
+        <p>$29.99/month</p>
+        <ul>
+            <li>Unlimited Projects</li>
+            <li>Priority Support</li>
+            <li>100GB Storage</li>
+        </ul>
+    </div>
+    
+    <div class="pricing-plan">
+        <h3>Enterprise Plan</h3>
+        <p>$99.99/month</p>
+        <ul>
+            <li>Unlimited Everything</li>
+            <li>24/7 Dedicated Support</li>
+            <li>Unlimited Storage</li>
+        </ul>
+    </div>
+</section>
+
+<!-- FORM SECTION -->
+<section id="form">
+    <h2>Contact Us</h2>
+    <form>
+        <label>Name:</label>
+        <input type="text" name="name" required><br><br>
+        
+        <label>Email:</label>
+        <input type="email" name="email" required><br><br>
+        
+        <label>Message:</label>
+        <textarea name="message" rows="5" cols="40" required></textarea><br><br>
+        
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+</body>
+</html>

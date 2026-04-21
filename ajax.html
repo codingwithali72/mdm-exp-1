@@ -1,0 +1,48 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="loadJSON()">Load JSON</button>
+    <div id="demo"></div>
+    <script>
+        function loadJSON() {
+            var xhttp = new XMLHttpRequest();
+            xhttp.onload = function() {
+                var obj = JSON.parse(this.responseText);
+                document.getElementById("demo").innerHTML = 
+                    obj.name + " " + obj.course + " " + obj.city;
+            }
+            xhttp.open("GET", "data.json", true);
+            xhttp.send();
+        }
+    </script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="loadJson()">Load JSON</button>
+    <div id="data"></div>
+    <script>
+        function loadJson(){
+            var xhr = new XMLHttpRequest();
+            xhr.onload=function(){
+                var obj =JSON.parse(this.responseText);
+                document.getElementById("data").innerHTML=obj.name;
+            }
+            xhr.open("GET","data.json",true);
+            xhr.send();
+        }
+    </script>
+</body>
+</html>
